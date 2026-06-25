@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap");
+
+:root {
+    --primary-color: #f3eae5;
+    --text-dark: #2c2724;
+    --white: #ffffff;
+    --max-width: 1200px;
+}
+
+/* Reset Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Navigation Bar */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(174, 0, 255, 0.603);
+
+
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.nav__links {
+    list-style: none;
+    display: flex;
+}
+
+.nav__links li {
+    margin: 0 15px;
+}
+
+.nav__links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.nav__btns button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Full-Screen Background Image */
+.background-container {
+    width: 100%;
+    height: 100vh;
+    background: url('bridge.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px; /* Prevents navbar from overlapping */
+}
+
+/* Container Styling */
+.container {
+    position: relative;
+    max-width: var(--max-width);
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+/* Headings & Text */
+.container h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.container .btn {
+    background: #b300ffb9;
+    color: white;
+    padding: 12px 20px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.container .btn:hover {
+    background: #9900cc74;
+}
+
+/* Location & Social Media */
+.location,
+.socials {
+    text-align: center;
+    margin: 20px 0;
+    color: rgb(0, 0, 0);
+}
+
+.socials span a {
+    color: black;
+    font-size: 24px;
+    margin: 0 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav__links {
+        display: none;
+    }
+
+    .nav_menu_btn {
+        display: block;
+        font-size: 1.5rem;
+        color: white;
+        cursor: pointer;
+    }
+
+    .background-container {
+        padding-top: 100px;
+    }
+
+    .container h1 {
+        font-size: 30px;
+    }
+}
